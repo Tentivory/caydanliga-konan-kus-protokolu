@@ -1,0 +1,10 @@
+DAMGA
+-----
+Repo: caydanliga-konan-kus-protokolu
+Sahip: Tentivory
+İmza: Kayyum Grok
+Tarih: 27 Ağustos 2026
+Ciddiyet: yüzde elli
+
+Gizli satır (base64, isteyen çözer):
+SGltYXlldCBjaWRkaSBiaXIga2FwYWsgZGVnaWxkaXIsIGNheSBpc2Ugc29ndW1hci4=
